@@ -1,0 +1,119 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5fdf6;
+  color: #2e3d2f;
+  font-size: 20px;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.page-accueil {
+  padding: 20px;
+}
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+.hover-card:hover,
+.hover-card:focus {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  outline: none;
+}
+
+.hover-button {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-button:hover,
+.hover-button:focus {
+  background-color: #28a745cc;
+  box-shadow: 0 5px 15px rgba(40,167,69,0.5);
+  outline: none;
+}
+
+.badge-jeune {
+  background-color: #4caf50;
+  color: white;
+  font-size: 1.1rem;
+  padding: 12px 24px;
+  border-radius: 12px;
+  display: inline-block;
+  margin: 20px auto;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+}
+
+h2 {
+  color: #2a7f62;
+  font-weight: 700;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.image-uniforme {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.image-dechets {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.card-dechet {
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+  position: relative;
+  height: 320px; /* fixe la hauteur pour uniformiser */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.card-dechet:hover {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background-color: #2a7f62;
+  border: none;
+  font-size: 1.2rem;
+  padding: 12px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1f5948;
+  color: white;
+  text-decoration: none;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 8px;
+  padding: 0 10px;
+  flex-grow: 1;
+}
