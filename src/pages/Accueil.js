@@ -25,7 +25,7 @@ const Accueil = () => {
 
       <p className="lead text-center" data-aos="fade-up" data-aos-delay="100">
         ♻️ Ce site est un <strong>projet porté par un jeune chercheur</strong>,
-        pour promouvoir la gestion durable des déchets non dangereux
+        visant à promouvoir la gestion durable des déchets non dangereux
         et leur valorisation énergétique.
       </p>
 
@@ -35,8 +35,8 @@ const Accueil = () => {
         data-aos-delay="150"
         aria-label="Citation inspirante sur la valorisation des déchets"
       >
-        "Transformer les déchets en énergie, c'est offrir une seconde vie à ce que l'on croyait perdu." <br />
-        – Une vision durable pour un avenir renouvelable
+        "Transformer les déchets en énergie, c’est offrir une seconde vie à ce que l’on croyait perdu."<br />
+        Une vision durable pour un avenir renouvelable.
       </blockquote>
 
       <section className="my-5">
